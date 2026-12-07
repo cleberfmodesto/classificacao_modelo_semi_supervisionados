@@ -10,3 +10,4 @@ vscode_printscreen.pngvenv/
 *.egg-info/
 dist/
 build/
+*.code-workspace
